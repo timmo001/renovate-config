@@ -8,7 +8,7 @@ pkl = "0.33.1"
 # mise needs uv 0.12.10 or later to install from the Python dependency lock
 uv = "0.13.12"
 actionlint = "1.7.12"
-shellcheck = "0.11.0"
+shellcheck = "0.12.0"
 
 [tools."npm:renovate"]
 version = "45.12.1"
