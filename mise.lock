@@ -137,14 +137,14 @@ backend = "npm:prettier"
 specifiers = ["3.10.3"]
 
 [[tools."npm:renovate"]]
-version = "45.34.2"
-aube = { path = ".mise/locks/npm-renovate/45.34.2~026f02c4", digest = "sha256:7fb44b71e52b74c083bf54be3962fdab28071b9537dadfee799018c56f88183b" }
+version = "45.35.0"
+aube = { path = ".mise/locks/npm-renovate/45.35.0~cb8e547a", digest = "sha256:e64baff0c895739d8845862be8834716c3e5b10fdec581c57e89f308e0856c1c" }
 backend = "npm:renovate"
-specifiers = ["45.34.2"]
+specifiers = ["45.35.0"]
 
 [tools."npm:renovate".options]
 allow_builds = '["re2"]'
-trust_policy_excludes = '["@yarnpkg/libzip@3.2.2"]'
+trust_policy_excludes = '["@yarnpkg/libzip@3.2.2", "fastq@1.20.4"]'
 
 [tools."npm:renovate".provenance]
 repository = "github.com/renovatebot/renovate"
@@ -159,6 +159,7 @@ uv = { path = ".mise/locks/pipx-yamllint/1.38.0", digest = "sha256:21cbf11ed1c49
 version = "0.33.1"
 backend = "aqua:apple/pkl"
 specifiers = ["0.33.1"]
+unsupported_platforms = ["macos-x64"]
 
 [tools.pkl."platforms.linux-arm64"]
 checksum = "sha256:4a752096dab13d7432e1f0a4f1219833df95e1e36ce0b8d424b0edb2cd5436f9"

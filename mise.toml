@@ -11,11 +11,12 @@ actionlint = "1.7.12"
 shellcheck = "0.12.0"
 
 [tools."npm:renovate"]
-version = "45.34.2"
+version = "45.35.0"
 # re2 downloads its native build, which Renovate uses to validate regexes
 allow_builds = ["re2"]
 # @yarnpkg/libzip 3.2.2 was published by arcanis from yarnpkg/berry without provenance
-trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"]
+# fastq 1.20.4 was published by matteo.collina from mcollina/fastq without provenance
+trust_policy_excludes = ["@yarnpkg/libzip@3.2.2", "fastq@1.20.4"]
 
 [tasks.format]
 description = "Format the repository with Prettier"
