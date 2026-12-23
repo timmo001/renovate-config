@@ -260,6 +260,17 @@
       "versioning": "regex:^(?<patch>\\d{8})\\.(?<build>\\d+)$"
     },
     {
+      "description": "Leave the shared hk base alone until the move to arbitre: from 20261223.0 it runs arbitre, which these repositories don't install yet, so every push would fail.",
+      "matchFileNames": ["hk.pkl", "**/hk.pkl"],
+      "matchDepNames": ["timmo001/workflows"],
+      "enabled": false
+    },
+    {
+      "description": "jactionlint 3.0.0 is the project renamed to arbitre, which mise can't verify under the jactionlint name. Hold on 2.x until the move to arbitre.",
+      "matchPackageNames": ["jactionlint", "jdx/jactionlint"],
+      "allowedVersions": "<3"
+    },
+    {
       "description": "Update Git submodules without a release delay.",
       "matchManagers": ["git-submodules"],
       "minimumReleaseAge": null
