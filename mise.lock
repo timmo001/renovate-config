@@ -137,10 +137,10 @@ backend = "npm:prettier"
 specifiers = ["3.10.3"]
 
 [[tools."npm:renovate"]]
-version = "45.43.1"
-aube = { path = ".mise/locks/npm-renovate/45.43.1~cb8e547a", digest = "sha256:d8b0b6992d820466b48e4c5098af2cab816255e7165ffbd668417eb83d9158d4" }
+version = "45.51.3"
+aube = { path = ".mise/locks/npm-renovate/45.51.3~cb8e547a", digest = "sha256:0affeaf0d0bbf5b0c2fc706c354da46529d78f347d9358acb7812bfb0186423e" }
 backend = "npm:renovate"
-specifiers = ["45.43.1"]
+specifiers = ["45.51.3"]
 
 [tools."npm:renovate".options]
 allow_builds = '["re2"]'
