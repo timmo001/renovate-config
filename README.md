@@ -13,7 +13,8 @@ Add this to `renovate.json`:
 }
 ```
 
-This follows the preset's default branch. Changes apply on the next Renovate run.
+This follows the preset's default branch. Changes apply on the next update run,
+Upkeep's or Renovate's.
 Keep repository-specific pins, custom managers and groups in the consumer config.
 
 ## Policy

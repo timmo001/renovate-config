@@ -25,6 +25,6 @@ Run `mise run check` and `mise run format:check` before committing. The
 
 ## Rollout
 
-Consumers pick up a change on their next Renovate run, so a broken preset breaks
-every repository that extends it. Keep changes small, and push to `main` only
-once the checks pass.
+Consumers pick up a change on their next update run, Upkeep's or Renovate's, so
+a broken preset breaks every repository that extends it. Keep changes small,
+and push to `main` only once the checks pass.
