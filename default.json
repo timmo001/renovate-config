@@ -146,8 +146,11 @@
     },
     {
       "description": "Leave Effect in OpenCode plugin packages alone: the OpenCode packages pin it exactly, so it moves with them when their update is applied, not on its own.",
-      "matchFileNames": ["**/opencode*/package.json"],
-      "matchPackageNames": ["effect", "@effect/**"],
+      "matchFileNames": [
+        "**/opencode*/package.json",
+        "!**/opencode-client/package.json"
+      ],
+      "matchPackageNames": ["effect", "@effect/**", "!@effect/tsgo"],
       "enabled": false
     },
     {
