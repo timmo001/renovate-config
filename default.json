@@ -286,7 +286,7 @@
         "https://github.com/home-assistant/frontend",
         "https://github.com/home-assistant/frontend.git"
       ],
-      "versioning": "regex:^(?<major>\\d{8})\\.(?<patch>\\d+)$"
+      "versioning": "regex:^(?<patch>\\d{8})\\.(?<build>\\d+)$"
     },
     {
       "description": "Skip branch-tracking digest updates for Home Assistant frontend submodules, so they never move to development commits.",
