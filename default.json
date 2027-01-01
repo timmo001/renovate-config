@@ -55,7 +55,8 @@
         "$.'on'.*.inputs.'python-version'.default[$type($) = 'string' and $ != ''].{'depName': 'python', 'datasource': 'python-version', 'versioning': 'python', 'currentValue': $}",
         "$.'on'.*.inputs.'jsr-cli-version'.default[$type($) = 'string' and $ != ''].{'depName': 'jsr', 'datasource': 'npm', 'currentValue': $}",
         "$.'on'.*.inputs.'npm-version'.default[$type($) = 'string' and $ != ''].{'depName': 'npm', 'datasource': 'npm', 'currentValue': $}",
-        "$.'on'.*.inputs.'actionlint-version'.default[$type($) = 'string' and $ != ''].{'depName': 'rhysd/actionlint', 'datasource': 'github-releases', 'currentValue': $}"
+        "$.'on'.*.inputs.'actionlint-version'.default[$type($) = 'string' and $ != ''].{'depName': 'rhysd/actionlint', 'datasource': 'github-releases', 'currentValue': $}",
+        "$.'on'.*.inputs.'skills-ref-version'.default[$type($) = 'string' and $ != ''].{'depName': 'skills-ref', 'datasource': 'pypi', 'versioning': 'pep440', 'currentValue': $}"
       ]
     },
     {
