@@ -2,7 +2,7 @@
 // timmo001/workflows, run check-only. Synced skills under .agents/skills are
 // another repository's files, so their Markdown isn't linted here.
 // Run the checks by hand with `hk check`.
-amends "package://github.com/timmo001/workflows/releases/download/20261114.0/hk-base@20261114.0.0#/base.pkl"
+amends "package://github.com/timmo001/workflows/releases/download/20261229.0/hk-base@20261229.0.0#/base.pkl"
 
 hooks {
   ["pre-push"] {
