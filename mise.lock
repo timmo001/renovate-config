@@ -153,7 +153,7 @@ repository = "github.com/renovatebot/renovate"
 version = "1.38.0"
 backend = "pipx:yamllint"
 specifiers = ["1.38.0"]
-uv = { path = ".mise/locks/pipx-yamllint/1.38.0", digest = "sha256:21cbf11ed1c491afb58b51bcefb1d921af6816681fa4a372becf0362bcc78332" }
+uv = { path = ".mise/locks/pipx-yamllint/1.38.0", digest = "sha256:26cd15e406d53ee5209f8fc9978450e4b8e8a05cf9ff6ac4c6acf95e4c5e496b" }
 
 [[tools.pkl]]
 version = "0.33.2"
